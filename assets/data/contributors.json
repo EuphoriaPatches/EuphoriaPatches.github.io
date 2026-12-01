@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-26T06:51:23.900Z",
+  "generated": "2026-12-01T14:15:47.548Z",
   "source": "stats_api",
   "contributors": [
     {
@@ -92,9 +92,9 @@
     },
     {
       "login": "EnragedPotato",
-      "additions": 14997,
-      "deletions": 14340,
-      "commits": 15,
+      "additions": 15022,
+      "deletions": 14349,
+      "commits": 16,
       "avatar_url": "https://avatars.githubusercontent.com/u/173880583?v=4",
       "html_url": "https://github.com/EnragedPotato"
     },
@@ -123,20 +123,20 @@
       "html_url": "https://github.com/EyaeM"
     },
     {
-      "login": "Milan4ikdudewtf",
-      "additions": 63,
-      "deletions": 20,
-      "commits": 10,
-      "avatar_url": "https://avatars.githubusercontent.com/u/157549423?v=4",
-      "html_url": "https://github.com/Milan4ikdudewtf"
-    },
-    {
       "login": "mist475",
       "additions": 1531,
       "deletions": 175,
       "commits": 10,
       "avatar_url": "https://avatars.githubusercontent.com/u/70655895?v=4",
       "html_url": "https://github.com/mist475"
+    },
+    {
+      "login": "Milan4ikdudewtf",
+      "additions": 63,
+      "deletions": 20,
+      "commits": 10,
+      "avatar_url": "https://avatars.githubusercontent.com/u/157549423?v=4",
+      "html_url": "https://github.com/Milan4ikdudewtf"
     },
     {
       "login": "Guy-that-exists",
@@ -203,14 +203,6 @@
       "html_url": "https://github.com/seancrain"
     },
     {
-      "login": "V2RA",
-      "additions": 36,
-      "deletions": 4,
-      "commits": 5,
-      "avatar_url": "https://avatars.githubusercontent.com/u/61801118?v=4",
-      "html_url": "https://github.com/V2RA"
-    },
-    {
       "login": "irisfofs",
       "additions": 13,
       "deletions": 5,
@@ -225,6 +217,14 @@
       "commits": 5,
       "avatar_url": "https://avatars.githubusercontent.com/u/77152778?v=4",
       "html_url": "https://github.com/Alexthw46"
+    },
+    {
+      "login": "V2RA",
+      "additions": 36,
+      "deletions": 4,
+      "commits": 5,
+      "avatar_url": "https://avatars.githubusercontent.com/u/61801118?v=4",
+      "html_url": "https://github.com/V2RA"
     },
     {
       "login": "yakisobadayo",
@@ -283,20 +283,20 @@
       "html_url": "https://github.com/Technicman69"
     },
     {
-      "login": "Eternal130",
-      "additions": 211,
-      "deletions": 86,
-      "commits": 4,
-      "avatar_url": "https://avatars.githubusercontent.com/u/111716703?v=4",
-      "html_url": "https://github.com/Eternal130"
-    },
-    {
       "login": "Shindryrth",
       "additions": 8,
       "deletions": 3,
       "commits": 4,
       "avatar_url": "https://avatars.githubusercontent.com/u/208110419?v=4",
       "html_url": "https://github.com/Shindryrth"
+    },
+    {
+      "login": "Eternal130",
+      "additions": 211,
+      "deletions": 86,
+      "commits": 4,
+      "avatar_url": "https://avatars.githubusercontent.com/u/111716703?v=4",
+      "html_url": "https://github.com/Eternal130"
     },
     {
       "login": "3ncanis",
@@ -427,20 +427,20 @@
       "html_url": "https://github.com/FelisMoon"
     },
     {
-      "login": "LetterN",
-      "additions": 6,
-      "deletions": 0,
-      "commits": 2,
-      "avatar_url": "https://avatars.githubusercontent.com/u/24603524?v=4",
-      "html_url": "https://github.com/LetterN"
-    },
-    {
       "login": "TheMysticalBard",
       "additions": 61,
       "deletions": 15,
       "commits": 2,
       "avatar_url": "https://avatars.githubusercontent.com/u/26950614?v=4",
       "html_url": "https://github.com/TheMysticalBard"
+    },
+    {
+      "login": "LetterN",
+      "additions": 6,
+      "deletions": 0,
+      "commits": 2,
+      "avatar_url": "https://avatars.githubusercontent.com/u/24603524?v=4",
+      "html_url": "https://github.com/LetterN"
     },
     {
       "login": "Satherov",
@@ -619,20 +619,20 @@
       "html_url": "https://github.com/Lakuar"
     },
     {
+      "login": "N1ghtWare",
+      "additions": 40,
+      "deletions": 14,
+      "commits": 1,
+      "avatar_url": "https://avatars.githubusercontent.com/u/104259106?v=4",
+      "html_url": "https://github.com/N1ghtWare"
+    },
+    {
       "login": "HazardEST",
       "additions": 25,
       "deletions": 0,
       "commits": 1,
       "avatar_url": "https://avatars.githubusercontent.com/u/11006855?v=4",
       "html_url": "https://github.com/HazardEST"
-    },
-    {
-      "login": "Apothicon02",
-      "additions": 24,
-      "deletions": 2,
-      "commits": 1,
-      "avatar_url": "https://avatars.githubusercontent.com/u/79332745?v=4",
-      "html_url": "https://github.com/Apothicon02"
     },
     {
       "login": "Waulk",
@@ -649,14 +649,6 @@
       "commits": 1,
       "avatar_url": "https://avatars.githubusercontent.com/u/142139320?v=4",
       "html_url": "https://github.com/hessian-mat"
-    },
-    {
-      "login": "icha-senpai",
-      "additions": 2,
-      "deletions": 1,
-      "commits": 1,
-      "avatar_url": "https://avatars.githubusercontent.com/u/10746379?v=4",
-      "html_url": "https://github.com/icha-senpai"
     },
     {
       "login": "Zaraney",
@@ -699,6 +691,14 @@
       "html_url": "https://github.com/sflems"
     },
     {
+      "login": "icha-senpai",
+      "additions": 2,
+      "deletions": 1,
+      "commits": 1,
+      "avatar_url": "https://avatars.githubusercontent.com/u/10746379?v=4",
+      "html_url": "https://github.com/icha-senpai"
+    },
+    {
       "login": "hazzuk",
       "additions": 3,
       "deletions": 0,
@@ -707,12 +707,12 @@
       "html_url": "https://github.com/hazzuk"
     },
     {
-      "login": "N1ghtWare",
-      "additions": 40,
-      "deletions": 14,
+      "login": "Apothicon02",
+      "additions": 24,
+      "deletions": 2,
       "commits": 1,
-      "avatar_url": "https://avatars.githubusercontent.com/u/104259106?v=4",
-      "html_url": "https://github.com/N1ghtWare"
+      "avatar_url": "https://avatars.githubusercontent.com/u/79332745?v=4",
+      "html_url": "https://github.com/Apothicon02"
     }
   ]
 }
