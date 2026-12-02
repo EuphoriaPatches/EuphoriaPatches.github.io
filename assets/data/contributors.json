@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T14:15:47.548Z",
+  "generated": "2026-12-02T20:03:25.359Z",
   "source": "stats_api",
   "contributors": [
     {
@@ -705,14 +705,6 @@
       "commits": 1,
       "avatar_url": "https://avatars.githubusercontent.com/u/31993698?v=4",
       "html_url": "https://github.com/hazzuk"
-    },
-    {
-      "login": "Apothicon02",
-      "additions": 24,
-      "deletions": 2,
-      "commits": 1,
-      "avatar_url": "https://avatars.githubusercontent.com/u/79332745?v=4",
-      "html_url": "https://github.com/Apothicon02"
     }
   ]
 }
