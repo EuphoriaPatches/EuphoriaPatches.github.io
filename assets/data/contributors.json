@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-04T12:57:36.078Z",
+  "generated": "2026-12-09T09:38:54.520Z",
   "source": "stats_api",
   "contributors": [
     {
       "login": "SpacEagle17",
-      "additions": 123838,
-      "deletions": 117196,
-      "commits": 450,
+      "additions": 123841,
+      "deletions": 117197,
+      "commits": 451,
       "avatar_url": "https://avatars.githubusercontent.com/u/46494907?v=4",
       "html_url": "https://github.com/SpacEagle17"
     },
@@ -619,20 +619,20 @@
       "html_url": "https://github.com/Lakuar"
     },
     {
+      "login": "ConsumerOfCows",
+      "additions": 24,
+      "deletions": 2,
+      "commits": 1,
+      "avatar_url": "https://avatars.githubusercontent.com/u/79332745?v=4",
+      "html_url": "https://github.com/ConsumerOfCows"
+    },
+    {
       "login": "N1ghtWare",
       "additions": 40,
       "deletions": 14,
       "commits": 1,
       "avatar_url": "https://avatars.githubusercontent.com/u/104259106?v=4",
       "html_url": "https://github.com/N1ghtWare"
-    },
-    {
-      "login": "HazardEST",
-      "additions": 25,
-      "deletions": 0,
-      "commits": 1,
-      "avatar_url": "https://avatars.githubusercontent.com/u/11006855?v=4",
-      "html_url": "https://github.com/HazardEST"
     },
     {
       "login": "Waulk",
@@ -707,12 +707,12 @@
       "html_url": "https://github.com/hazzuk"
     },
     {
-      "login": "ConsumerOfCows",
-      "additions": 24,
-      "deletions": 2,
+      "login": "HazardEST",
+      "additions": 25,
+      "deletions": 0,
       "commits": 1,
-      "avatar_url": "https://avatars.githubusercontent.com/u/79332745?v=4",
-      "html_url": "https://github.com/ConsumerOfCows"
+      "avatar_url": "https://avatars.githubusercontent.com/u/11006855?v=4",
+      "html_url": "https://github.com/HazardEST"
     }
   ]
 }
