@@ -1,5 +1,5 @@
 {
-  "latest_screenshot_id": 126,
+  "latest_screenshot_id": 127,
   "screenshots": [
     {
       "screenshot_id": 1,
@@ -630,7 +630,12 @@
       "screenshot_id": 126,
       "username": "!PETEandhisBEANS",
       "file_extension": "png"
+    },
+    {
+      "screenshot_id": 127,
+      "username": "Serberus",
+      "file_extension": "png"
     }
   ],
-  "last_recorded_id": 126
+  "last_recorded_id": 127
 }
