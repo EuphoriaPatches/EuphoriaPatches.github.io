@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T09:38:54.520Z",
+  "generated": "2026-12-12T13:41:06.804Z",
   "source": "stats_api",
   "contributors": [
     {
@@ -92,9 +92,9 @@
     },
     {
       "login": "EnragedPotato",
-      "additions": 15022,
-      "deletions": 14349,
-      "commits": 16,
+      "additions": 15050,
+      "deletions": 14358,
+      "commits": 17,
       "avatar_url": "https://avatars.githubusercontent.com/u/173880583?v=4",
       "html_url": "https://github.com/EnragedPotato"
     },
@@ -619,20 +619,20 @@
       "html_url": "https://github.com/Lakuar"
     },
     {
-      "login": "ConsumerOfCows",
-      "additions": 24,
-      "deletions": 2,
-      "commits": 1,
-      "avatar_url": "https://avatars.githubusercontent.com/u/79332745?v=4",
-      "html_url": "https://github.com/ConsumerOfCows"
-    },
-    {
       "login": "N1ghtWare",
       "additions": 40,
       "deletions": 14,
       "commits": 1,
       "avatar_url": "https://avatars.githubusercontent.com/u/104259106?v=4",
       "html_url": "https://github.com/N1ghtWare"
+    },
+    {
+      "login": "ConsumerOfCows",
+      "additions": 24,
+      "deletions": 2,
+      "commits": 1,
+      "avatar_url": "https://avatars.githubusercontent.com/u/79332745?v=4",
+      "html_url": "https://github.com/ConsumerOfCows"
     },
     {
       "login": "Waulk",
