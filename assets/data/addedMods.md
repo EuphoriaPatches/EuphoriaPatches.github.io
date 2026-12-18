@@ -1,4 +1,4 @@
-### Last updated: December 13, 2026, 17:49 UTC
+### Last updated: December 17, 2026, 21:45 UTC
 [# Copyright (c) 2026 SpacEagle17 – MIT License (https://opensource.org/licenses/MIT) or credit-only use, see https://github.com/EuphoriaPatches/propertiesFiles#license]: #
 # CURRENTLY ADDED MODS
 ### WHERE TO CONTRIBUTE:
@@ -377,6 +377,7 @@ Here we can keep track of what mods have been added and what version a contribut
 | [Neapolitan](https://www.curseforge.com/minecraft/mc-mods/neapolitan) | 5.0.0 | Foliage Only |
 | [Nekomas Fixed](https://modrinth.com/mod/nekomas-fixed) | 0.5.4 | Fully Added |
 | [Neo Eco AE Extension](https://modrinth.com/mod/neoecoae) | 21.1.1 | Ores Only |
+| [Neo Vitae](https://modrinth.com/mod/neovitae) | 1.1.57 | Partial Support | # Light sources and emissive blocks. Blood Lamp colors need 1.1.57 or newer
 | [Neon Lamps](https://curseforge.com/minecraft/mc-mods/neon-lamps) | 1.0.0 | Fully Added |
 | [Nether Archives](https://modrinth.com/mod/nether-archives) | 0.3.6 | Fully Added |
 | [Nether's Delight](https://modrinth.com/mod/nethers-delight) | | In Testing | # Why is soil in the Deepslate Diamond Ore ID??
@@ -405,6 +406,7 @@ Here we can keep track of what mods have been added and what version a contribut
 | [Pam's HarvestCraft 2 - Crops](https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft-2-crops) | | Partial Support |
 | [Pam's HarvestCraft 2 - Trees](https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft-2-trees) | | Fully Added |
 | [Philip's Ruins](https://modrinth.com/mod/philips-ruins) | | Miniscule | # Light sources only
+| [Physics Mod](https://modrinth.com/mod/physicsmod) | 190b | Particles Only |
 | [Placeable Items](https://www.curseforge.com/minecraft/mc-mods/placeable-items) | 3.3 | Fully Added |
 | [Player Plates \(Obsidian Plates\)](https://www.curseforge.com/minecraft/mc-mods/player-plates) | 1.3.1.1 | Fully Added |
 | [PlusTiC](https://www.curseforge.com/minecraft/mc-mods/plusticminusbad) | 8.0.1.0 | Fully Added | # Rich history with this one, will not link original but it's uploaded safe counterpart made by someone else.
